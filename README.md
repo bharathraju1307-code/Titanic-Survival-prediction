@@ -64,11 +64,11 @@ The dataset contains passenger details and a target variable:
 📊 Model Performance
 
 Algorithm| Accuracy
-Logistic Regression| 0.8044%
-Decision Tree| 0.7765%
-Random Forest| 0.8156%
-KNN| 0.7988%
-SVM| 0.8156%
+.Logistic Regression- 0.8044%
+.Decision Tree- 0.7765%
+.Random Forest- 0.8156%
+.KNN- 0.7988%
+.SVM- 0.8156%
 
 📈 Results and Conclusion
 
